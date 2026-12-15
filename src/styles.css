@@ -1,0 +1,92 @@
+:root {
+  --bg: #0b1020;
+  --card: #131a2e;
+  --card2: #1a2340;
+  --border: #25304f;
+  --text: #e2e8f0;
+  --muted: #8b98b5;
+  --green: #34d399;
+  --orange: #fbbf24;
+  --red: #f87171;
+  --blue: #60a5fa;
+  --purple: #a78bfa;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.app-root { padding: 0 24px 60px; }
+
+.header {
+  padding: 20px 0 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.header h1 { margin: 0; font-size: 22px; font-weight: 800; }
+.subtitle { font-size: 12px; color: var(--muted); margin-top: 2px; }
+
+.tabsbar {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 4px;
+  margin-bottom: 4px;
+}
+.tabbtn {
+  padding: 7px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+.tabbtn.active { background: var(--border); color: var(--text); }
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 10px;
+  margin: 16px 0;
+}
+
+.grid2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.fieldlabel { font-size: 12px; color: var(--muted); margin-bottom: 4px; }
+
+.act-table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+.act-table th {
+  color: var(--muted);
+  text-align: left;
+  padding: 8px;
+  font-weight: 600;
+  border-bottom: 1px solid var(--border);
+}
+.act-table tbody tr { border-bottom: 1px solid var(--border); cursor: pointer; }
+.act-table td { padding: 8px; }
+.act-detail { background: var(--card2); padding: 14px; cursor: default; }
+
+input, select, textarea, button { font-family: inherit; }
+input[type="range"] { accent-color: var(--blue); }
+select { color-scheme: dark; }
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
